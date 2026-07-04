@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# --- Project-specific: MLflow ---
+mlflow_data/mlruns/
+mlflow_data/mlartifacts/
+mlflow_data/mlflow.db
+deployment/batch/mlflow.db
+deployment/web-service-mlflow/mlflow.db
+deployment/web-service-mlflow/artifacts/
+
+# --- Project-specific: models & data (regenerable / large) ---
+models/*.bin
+models/run_id.txt
+deployment/web-services/*.bin
+deployment/web-service-mlflow/*.bin
+taxi-monitoring/models/*.bin
+data/*.parquet
+taxi-monitoring/data/*.parquet
+deployment/batch/output/
+
+# --- Project-specific: monitoring workspace (generated snapshots) ---
+taxi-monitoring/workspace/
+
+# Pipenv
+Pipfile.lock
